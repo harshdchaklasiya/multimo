@@ -50,7 +50,7 @@ export default function Home() {
               Request Early Access
             </a>
             <a
-              href="https://harshchaklaseeya.github.io/"
+              href="https://harshdchaklasiya.github.io/"
               className="rounded-full border border-neutral-800 bg-neutral-900 px-6 py-3 text-sm font-medium text-neutral-200 hover:border-neutral-700 transition-colors"
             >
               Built by Harsh Chaklasiya
@@ -122,7 +122,7 @@ export default function Home() {
 
       <footer className="border-t border-neutral-900 py-8 text-center text-xs text-neutral-500">
         © {new Date().getFullYear()} MultiMo ·{" "}
-        <a href="https://harshchaklaseeya.github.io/" className="hover:text-neutral-300 underline">
+        <a href="https://harshdchaklasiya.github.io/" className="hover:text-neutral-300 underline">
           Harsh Chaklasiya
         </a>
       </footer>
